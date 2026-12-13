@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  macOS launchd agent: posts daily at 00:00 local time, on wake if the Mac
+  was asleep, and at login (RunAtLoad) if it was off. `--daily` makes sure
+  only one post goes out per day. Install: see README.md.
+  __PROJECT_DIR__ is replaced with the absolute project path on install.
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>local.flickr2instagram.daily</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>__PROJECT_DIR__/.venv/bin/python</string>
+        <string>__PROJECT_DIR__/flickr_to_instagram.py</string>
+        <string>--daily</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>__PROJECT_DIR__</string>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>0</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>__PROJECT_DIR__/post.log</string>
+    <key>StandardErrorPath</key>
+    <string>__PROJECT_DIR__/post.log</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>TZ</key>
+        <string>Europe/Berlin</string>
+    </dict>
+</dict>
+</plist>

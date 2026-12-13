@@ -1,0 +1,15 @@
+# Secrets -- never commit
+.env
+flickr_oauth_token.json
+flickr_oauth_token.pending.json
+
+# Local environment / caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated / runtime files
+work/
+*.log
+review.html

@@ -1,0 +1,6 @@
+requests>=2.32
+requests-oauthlib>=2.0
+pillow>=11
+apscheduler>=3.10
+tzdata
+cloudinary>=1.40

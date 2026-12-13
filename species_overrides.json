@@ -1,0 +1,866 @@
+{
+  "51242545964": {
+    "en": "Red Kite",
+    "latin": "Milvus milvus",
+    "_note": "identified by Claude from image: rufous body, deeply forked red tail, pale primary patches"
+  },
+  "51854477090": {
+    "en": "Vervet Monkey",
+    "latin": "Chlorocebus pygerythrus",
+    "_note": "identified by Claude from image: black face, white brow band, grizzled grey coat; Uganda trip (next photo tagged Kampala)"
+  },
+  "51914056680": {
+    "en": "Western Cattle Egret",
+    "latin": "Bubulcus ibis",
+    "icon": "🪶",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Two white herons from below against an overcast sky; short stout yellowish bill, compact body, dark legs fit cattle egret. Backlit and seen only from beneath, so a small white egret (e.g. little/intermediate egret) can't be fully ruled out."
+  },
+  "51862025147": {
+    "en": "Lion",
+    "latin": "Panthera leo",
+    "icon": "🦁",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Young lion (no mane yet, black tail tuft) walking through dry grass; a second lion lies resting in the bottom-right corner."
+  },
+  "51934869705": {
+    "en": "Barn Swallow",
+    "latin": "Hirundo rustica",
+    "icon": "🐦",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Swallow in flight with dark glossy upperparts, dark head/throat, buff underparts and long tail streamers - fits barn swallow (a common winter visitor in Uganda in February). Image is soft and the throat colour isn't visible, so other dark-headed African swallows can't be excluded with certainty. A second blurred swallow at the bottom right."
+  },
+  "51871823470": {
+    "en": "African Bush Elephant",
+    "latin": "Loxodonta africana",
+    "icon": "🐘",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Young elephant calf trotting ahead of an adult with ears spread; large ears and savanna habitat fit African bush elephant."
+  },
+  "51887159518": {
+    "en": "Defassa Waterbuck",
+    "latin": "Kobus ellipsiprymnus defassa",
+    "icon": "🦌",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Male waterbuck with long ringed forward-curving horns, white muzzle and throat; the defassa form is the one occurring in Uganda."
+  },
+  "51933271107": {
+    "en": "Goliath Heron",
+    "latin": "Ardea goliath",
+    "icon": "🪶",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Very large grey heron with chestnut head and neck, standing on water hyacinth. Background: herd of African buffalo wallowing in mud with hippos; Egyptian geese at left edge."
+  },
+  "51871494149": {
+    "en": "African Fish Eagle",
+    "latin": "Haliaeetus vocifer",
+    "icon": "🦅",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Adult with white head, chestnut body and white tail grappling talons with a darker, mottled bird at left - most likely an immature African fish eagle (white-ish tail/legs, brown plumage)."
+  },
+  "51914057530": {
+    "en": "Common Hippopotamus",
+    "latin": "Hippopotamus amphibius",
+    "icon": "🦛",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Adult hippo with a small calf standing among water hyacinth; another hippo partly visible at left."
+  },
+  "51870217537": {
+    "en": "Olive Baboon",
+    "latin": "Papio anubis",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Troop of olive-grey baboons with long muzzles, the species of baboon found in Uganda; a youngster in the middle is eating, two on the right are grooming."
+  },
+  "51871180351": {
+    "en": "Pied Kingfisher",
+    "latin": "Ceryle rudis",
+    "icon": "🐦",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Black-and-white barred kingfisher with long dagger bill, caught in flight low over grass."
+  },
+  "54836161417": {
+    "en": "African Bush Elephant",
+    "latin": "Loxodonta africana",
+    "icon": "🐘",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Single elephant in silhouette wading at the edge of a lake/channel with sparkling water; several hippos lying in the water nearby. ID by shape and location (bush elephant range)."
+  },
+  "51871831975": {
+    "en": "African Fish Eagle",
+    "latin": "Haliaeetus vocifer",
+    "icon": "🦅",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Pair of adults with white head and breast, chestnut belly, black wings and yellow face, perched on a dead branch."
+  },
+  "52284424811": {
+    "en": "Western Cattle Egret",
+    "latin": "Bubulcus ibis",
+    "icon": "🪶",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Small stocky white egret with short yellow bill, yellow eye and buff wash on the crown, standing in grass."
+  },
+  "52310094388": {
+    "en": "African Buffalo",
+    "latin": "Syncerus caffer",
+    "icon": "🐃",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Close-up of a buffalo bull's head with the heavy horn boss, flies on the face; savanna-type (Cape) buffalo."
+  },
+  "52309644466": {
+    "en": "Common Eland",
+    "latin": "Taurotragus oryx",
+    "icon": "🦌",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Large antelope with spiralled horns, tufted tail and faint white body stripes, seen from behind; several oxpeckers riding on its back (species not determinable)."
+  },
+  "52310151864": {
+    "en": "Rothschild's Giraffe",
+    "latin": "Giraffa camelopardalis camelopardalis",
+    "icon": "🦒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Group of about eight giraffes with unspotted whitish lower legs typical of the Rothschild's/Nubian giraffe, the form found in Uganda. Giraffe taxonomy is debated (some split them into several species)."
+  },
+  "52309643531": {
+    "en": "African Buffalo",
+    "latin": "Syncerus caffer",
+    "icon": "🐃",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Four buffaloes staring at the camera, with an oxpecker on one; two Rothschild's giraffes browsing in the background."
+  },
+  "52309656871": {
+    "en": "Rothschild's Giraffe",
+    "latin": "Giraffa camelopardalis camelopardalis",
+    "icon": "🦒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Two young giraffes seen from behind, looking back over their shoulders; white unspotted lower legs typical of Rothschild's/Nubian giraffe. Taxonomy debated."
+  },
+  "52310187480": {
+    "en": "Common Eland",
+    "latin": "Taurotragus oryx",
+    "icon": "🦌",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Eland with spiralled horns and white body stripes, peeking through bushes; two oxpeckers on its back (yellowish bills suggest yellow-billed oxpecker, Buphagus africanus, but not certain). Second eland partly visible behind."
+  },
+  "52310167694": {
+    "en": "Plains Zebra",
+    "latin": "Equus quagga",
+    "icon": "🦓",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Two zebras with broad stripes reaching the belly and faint shadow stripes, standing in tall grass."
+  },
+  "52309213632": {
+    "en": "Rwenzori Plate-nosed Chameleon",
+    "latin": "Kinyongia xenorhina",
+    "icon": "🦎",
+    "confidence": "low",
+    "_note": "identified by Claude from image: Chameleon hanging head-down on a mossy trunk in montane forest (GPS near the Rwenzori foothills). A blunt rostral projection on the snout suggests a plate-nosed Kinyongia, but the angle and shallow focus make it uncertain; a female (hornless) Rwenzori three-horned chameleon (Trioceros johnstoni) or another Albertine Rift chameleon can't be ruled out. Please verify."
+  },
+  "52310458235": {
+    "en": "Rwenzori Three-horned Chameleon (Johnston's Chameleon)",
+    "latin": "Trioceros johnstoni",
+    "icon": "🦎",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Male with three annulated rostral horns, green with dark mottling, held on a hand; Kasese/Rwenzori region fits T. johnstoni. Jackson's chameleon (T. jacksonii) also has three horns but is East Kenyan/Tanzanian, so ruled out mainly by range, not by pixels."
+  },
+  "52614631812": {
+    "en": "Palm-nut Vulture",
+    "latin": "Gypohierax angolensis",
+    "icon": "🦅",
+    "confidence": "low",
+    "_note": "identified by Claude from image: Four raptors silhouetted in a dead tree against overcast sky; two show white bodies with black wing patches (palm-nut vulture pattern), the two brown ones could be juveniles of the same species. Backlit and small in frame; mixed group with other vultures/eagles not ruled out."
+  },
+  "52615141321": {
+    "en": "Spotted Hyena",
+    "latin": "Crocuta crocuta",
+    "icon": "🐾",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Two spotted hyenas (spotted coat, rounded ears) at a fresh antelope carcass (white belly, curved dark horn; probably Uganda kob)."
+  },
+  "52615571285": {
+    "en": "African Fish Eagle",
+    "latin": "Haliaeetus vocifer",
+    "icon": "🦅",
+    "confidence": "high",
+    "_note": "identified by Claude from image: White head, chest and tail, black wings, chestnut shoulders, yellow facial skin; unmistakable."
+  },
+  "52615626223": {
+    "en": "Common Hippopotamus",
+    "latin": "Hippopotamus amphibius",
+    "icon": "🦛",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Pod of hippos resting in water, close-up of one with eyes closed, chin resting on a neighbour."
+  },
+  "52615567955": {
+    "en": "Nile Crocodile",
+    "latin": "Crocodylus niloticus",
+    "icon": "🐊",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Large crocodile basking in grass with mouth open (gaping to regulate temperature); robust snout, interlocking teeth; Nile crocodile is the only large croc in this area."
+  },
+  "52615133941": {
+    "en": "Nile Crocodile",
+    "latin": "Crocodylus niloticus",
+    "icon": "🐊",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Extreme close-up of eye with vertical slit pupil and armoured scales; same individual/sequence as previous frame (one minute later, same GPS)."
+  },
+  "53252554523": {
+    "en": "Common Warthog",
+    "latin": "Phacochoerus africanus",
+    "icon": "🐗",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Grey bristly boar with large curved upper tusks and facial warts, standing in tall grass. No GPS/tags; Uganda assumed from the trip sequence (same dates as geotagged Uganda shots)."
+  },
+  "52615562410": {
+    "en": "Leopard",
+    "latin": "Panthera pardus",
+    "icon": "🐆",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Rosette-patterned big cat with tracking collar, walking in evening light."
+  },
+  "53252262391": {
+    "en": "Leopard",
+    "latin": "Panthera pardus",
+    "icon": "🐆",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Collared leopard yawning, canines fully visible; same collared individual as 52615562410 a few minutes earlier. No GPS/tags; Uganda assumed from the trip sequence (same dates as geotagged Uganda shots)."
+  },
+  "53252262411": {
+    "en": "Leopard",
+    "latin": "Panthera pardus",
+    "icon": "🐆",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Collared leopard portrait, sitting, looking right; same individual as the previous frames. No GPS/tags; Uganda assumed from the trip sequence (same dates as geotagged Uganda shots)."
+  },
+  "53252554548": {
+    "en": "Lion",
+    "latin": "Panthera leo",
+    "icon": "🦁",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Young male lion with developing dark mane, lying in tall grass in early morning light. No GPS/tags; Uganda assumed from the trip sequence (same dates as geotagged Uganda shots)."
+  },
+  "55161764235": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Young gorilla with thick black fur peeking out between leaves; Rubanda district (Bwindi area) only has mountain gorillas."
+  },
+  "55161383651": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Gorilla face barely visible in dense undergrowth; small in frame but unambiguous at this location."
+  },
+  "55161549093": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Adult gorilla lying back among leaves, chewing on plants with teeth showing."
+  },
+  "55161383811": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Extreme close-up of nose, lips and eye while chewing a plant stem."
+  },
+  "55161383881": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Profile of a gorilla with mouth slightly open, looking right."
+  },
+  "55161549113": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Juvenile hanging from a vine with one arm while eating leaves."
+  },
+  "55161548753": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Juvenile clutching stem, leaf in front of the mouth, staring at camera."
+  },
+  "55160491862": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Close-up of a gorilla hand holding green flower buds; animal itself mostly out of frame."
+  },
+  "55161383306": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Juvenile sitting on a branch in the canopy, eating."
+  },
+  "55161636029": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Infant gorilla, long thick black fur, broad nose; Rubanda district (Bwindi area) is mountain gorilla range"
+  },
+  "55161383371": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Young gorilla with amber eyes peeking through branches; mountain gorilla range"
+  },
+  "55161548518": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Juvenile gorilla, face half-hidden in dense foliage with a beam of sunlight on it; mountain gorilla range"
+  },
+  "55160491577": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Infant gorilla gazing up at a flowering plant; mountain gorilla range"
+  },
+  "55161548408": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Young gorilla eating a bunch of white flowers/buds; mountain gorilla range"
+  },
+  "55161635574": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Close-up of a gorilla hand resting on a mossy branch (no face visible); species from location and same sighting sequence"
+  },
+  "55161635874": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Juvenile gorilla hanging upside down from a branch; mountain gorilla range"
+  },
+  "55161382631": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Older juvenile gorilla resting chin on hand, hugging a mossy branch; mountain gorilla range"
+  },
+  "55161635504": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Young gorilla hanging from one arm between mossy stems, chewing leaves; mountain gorilla range"
+  },
+  "55161547658": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Tight close-up of an adult/subadult gorilla face and hand gripping a branch; mountain gorilla range"
+  },
+  "55161548093": {
+    "en": "Mountain Gorilla",
+    "latin": "Gorilla beringei beringei",
+    "icon": "🦍",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Bulky adult gorilla behind a branch, scratching its head; mountain gorilla range"
+  },
+  "54833220092": {
+    "en": "Vervet Monkey",
+    "latin": "Chlorocebus pygerythrus",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Black face with white brow band, grizzled grey-olive coat, white belly; East African range (Nakasongola)"
+  },
+  "54833221262": {
+    "en": "Southern White Rhinoceros",
+    "latin": "Ceratotherium simum simum",
+    "icon": "🦏",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Two rhinos with broad square lips and two horns touching heads; Uganda's only wild-living rhinos (Nakasongola) are southern white rhinos"
+  },
+  "54833216822": {
+    "en": "Southern White Rhinoceros",
+    "latin": "Ceratotherium simum simum",
+    "icon": "🦏",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Rhino calf with square lip; on its back seven black, long-tailed birds with pinkish bills, most likely juvenile Piapiacs (Ptilostomus afer), which ride on large mammals in Uganda (bird ID medium)"
+  },
+  "54834084781": {
+    "en": "Black-necked Tree Agama",
+    "latin": "Acanthocercus atricollis",
+    "icon": "🦎",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Breeding male with bright blue head and body speckled with yellow-green, tail fading to olive; blue head (not orange/red) argues against Agama lionotus/finchi, but the black neck patch typical of A. atricollis isn't clearly visible"
+  },
+  "53414840210": {
+    "en": "Southern White Rhinoceros",
+    "latin": "Ceratotherium simum simum",
+    "icon": "🦏",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Only the rear end is visible (broad rump, curled tail); no head/lip features, ID based on location (Nakasongola rhino sanctuary only holds southern white rhinos). A person in blue is partly visible in the background top left"
+  },
+  "53413481137": {
+    "en": "Common Warthog",
+    "latin": "Phacochoerus africanus",
+    "icon": "🐗",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Curved upper tusks, facial warts, sparse mane, grey skin"
+  },
+  "53414400051": {
+    "en": "Grey Crowned Crane",
+    "latin": "Balearica regulorum",
+    "icon": "🦩",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Golden bristly crown, black velvet forehead, white cheek patch topped with red, red gular wattle, grey neck (not black-crowned crane)"
+  },
+  "53414399696": {
+    "en": "Olive Baboon",
+    "latin": "Papio anubis",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Olive-brown grizzled coat, dark long muzzle, kinked tail; female with infant riding on her back; Masindi is within olive baboon range"
+  },
+  "53414722114": {
+    "en": "Rothschild's Giraffe",
+    "latin": "Giraffa camelopardalis camelopardalis",
+    "icon": "🦒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Pale cream lines between brown patches, ossicones with black tufts; legs not visible, but this is the only giraffe subspecies in northern Uganda"
+  },
+  "53413474402": {
+    "en": "Lion",
+    "latin": "Panthera leo",
+    "icon": "🦁",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Young lion without mane (lioness or subadult), walking towards camera on a red dirt track; sex not certain"
+  },
+  "53414831210": {
+    "en": "Lion",
+    "latin": "Panthera leo",
+    "icon": "🦁",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Subadult lion, head-on portrait; tawny coat, rounded ears, faint wispy fur on cheeks/neck - could be a young male just starting a mane or a young lioness, sex not certain. Face peppered with flies."
+  },
+  "53414830735": {
+    "en": "Lelwel Hartebeest (Jackson's Hartebeest)",
+    "latin": "Alcelaphus buselaphus lelwel",
+    "icon": "🦌",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Long narrow face, bracket-shaped ridged horns on a pedicle, uniform tawny-red coat, black tail tuft and dark leg marks; Jackson's/Lelwel form is the hartebeest of NW Uganda."
+  },
+  "53414716959": {
+    "en": "African Bush Elephant",
+    "latin": "Loxodonta africana",
+    "icon": "🐘",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Black-and-white close-up of head and trunk with short tusks; very wrinkled trunk and large head shape fit savanna elephant (the species of the northern Ugandan savanna)."
+  },
+  "53414716689": {
+    "en": "Common Hippopotamus",
+    "latin": "Hippopotamus amphibius",
+    "icon": "🦛",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Pod of hippos in brown river water, one doing the wide-open-mouth 'yawn' display showing its large lower canines. Water hyacinth along the bank."
+  },
+  "53414554178": {
+    "en": "African Darter",
+    "latin": "Anhinga rufa",
+    "icon": "🐦",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Long snake-like rufous neck with white stripe, dagger bill, black body with silvery streaked wing coverts, long tail; wings spread to dry on a snag."
+  },
+  "53413468432": {
+    "en": "Nile Monitor",
+    "latin": "Varanus niloticus",
+    "icon": "🦎",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Large monitor with dark olive-black body covered in yellow spot bands, banded black-white throat/head, sharp claws; classic Nile monitor pattern."
+  },
+  "53414366386": {
+    "en": "Scarlet-chested Sunbird",
+    "latin": "Chalcomitra senegalensis",
+    "icon": "🐦",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Brown bird with long decurved bill and a scarlet chest patch over mottled yellowish-brown underparts - fits an immature/moulting male scarlet-chested sunbird. Not in full adult plumage, so other red-breasted sunbirds not 100% excluded. Bird is sitting on the ground with open bill, unusual (possibly juvenile or stunned)."
+  },
+  "53551129991": {
+    "en": "Common Ostrich",
+    "latin": "Struthio camelus",
+    "icon": "🪶",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Female (grey-brown fluffy plumage) striding through grassland; Masai ostrich (S. c. massaicus) is the form in the Nairobi area."
+  },
+  "53551323023": {
+    "en": "Common Ostrich",
+    "latin": "Struthio camelus",
+    "icon": "🪶",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Male (black body plumage, white neck ring) with pinkish bare neck = common/Masai ostrich, not the blue-necked Somali ostrich."
+  },
+  "53551082501": {
+    "en": "Lion",
+    "latin": "Panthera leo",
+    "icon": "🦁",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Lioness in profile, mouth open showing canines, fresh blood on cheek and chin suggesting a recent meal."
+  },
+  "53551526000": {
+    "en": "Lion",
+    "latin": "Panthera leo",
+    "icon": "🦁",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Lioness walking out of the bush toward the camera, amber eyes, mouth slightly open, bloodstains on chest/face."
+  },
+  "53551418519": {
+    "en": "Lion",
+    "latin": "Panthera leo",
+    "icon": "🦁",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Same lioness, head lowered, walking through grass, blood on muzzle and chest."
+  },
+  "53868168587": {
+    "en": "Grey Heron",
+    "latin": "Ardea cinerea",
+    "icon": "🪶",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Mainly a landscape: mirror-calm lake, wooded shore and mountain. A small heron flying low over the water with its reflection - grey wings with dark flight feathers fit grey heron, but the bird is tiny in the frame."
+  },
+  "53869065416": {
+    "en": "Sika Deer",
+    "latin": "Cervus nippon",
+    "icon": "🦌",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Hind with fawn; small deer with white-spotted summer coat, pale face, white-rimmed ears. Fits sika deer (well established in Kerry); fallow deer not completely ruled out since rump/tail and metatarsal gland are not visible."
+  },
+  "53927429917": {
+    "en": "Northern Gannet",
+    "latin": "Morus bassanus",
+    "icon": "🐦",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Several adults on a rocky ledge: white body, buff-yellow head, pale blue-grey dagger bill with black facial lines, black wingtips."
+  },
+  "53928675389": {
+    "en": "Northern Gannet",
+    "latin": "Morus bassanus",
+    "icon": "🐦",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Gannet in flight against blue sky; mostly white with dark flecks on the upperwing/secondaries, suggesting a sub-adult (3rd-4th year) bird. Large webbed feet visible."
+  },
+  "54080237500": {
+    "en": "Red Deer",
+    "latin": "Cervus elaphus",
+    "icon": "🦌",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Young stag with velvet antlers (brow tines visible) lying in a sunlit patch in dark woodland; build and greyish-brown summer coat fit red deer. Lighting is very dark and other deer in the background are only silhouettes; sika not entirely excluded."
+  },
+  "54834391695": {
+    "en": "Southern White Rhinoceros",
+    "latin": "Ceratotherium simum simum",
+    "icon": "🦏",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Two rhinos resting in shade; square lip, long front horn, large head and shoulder hump typical of white rhino. In Uganda, rhinos in this area are southern white rhinos."
+  },
+  "54837248655": {
+    "en": "Goliath Heron",
+    "latin": "Ardea goliath",
+    "icon": "🪶",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Huge heron with rufous-chestnut head and neck, grey upperparts, black-streaked foreneck, heavy dark bill; taking off low over water."
+  },
+  "54834374634": {
+    "en": "African Darter",
+    "latin": "Anhinga rufa",
+    "icon": "🐦",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Rufous neck with pale stripe, dagger bill, dark wings with silvery streaks, long tail; landing/taking off on rippled water."
+  },
+  "54834318008": {
+    "en": "Lion",
+    "latin": "Panthera leo",
+    "icon": "🦁",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Lioness (or young lion) lying draped over a tree branch, eyes half closed, in evening light."
+  },
+  "54964036500": {
+    "en": "Brown Bear",
+    "latin": "Ursus arctos",
+    "icon": "🐻",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Large brown bear with shoulder hump, rounded ears, long claws; walking toward camera through autumn forest."
+  },
+  "54963901818": {
+    "en": "Eurasian Lynx",
+    "latin": "Lynx lynx",
+    "icon": "🐈",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Black ear tufts, spotted tawny face, ruff; head peeking over a moss-covered boulder mid-yawn."
+  },
+  "54963970409": {
+    "en": "Eurasian Eagle-owl",
+    "latin": "Bubo bubo",
+    "icon": "🦉",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Very large owl with long ear tufts, orange eyes, heavily streaked buff plumage; sitting against a rock behind beech leaves."
+  },
+  "55147524139": {
+    "en": "Chimpanzee",
+    "latin": "Pan troglodytes schweinfurthii",
+    "icon": "🐒",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Backlit silhouette of a large ape hanging one-armed from a branch; build and posture fit chimpanzee (the only great ape at this Kamwenge/Kibale-area location), but face detail is not visible."
+  },
+  "55147524354": {
+    "en": "Chimpanzee",
+    "latin": "Pan troglodytes schweinfurthii",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Black-haired ape with bare face, prominent brow ridge and large ears, resting in a tree fork."
+  },
+  "55146394502": {
+    "en": "Chimpanzee",
+    "latin": "Pan troglodytes schweinfurthii",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Two adult chimpanzees grooming face to face on a mossy branch, more individuals behind."
+  },
+  "55146395157": {
+    "en": "Chimpanzee",
+    "latin": "Pan troglodytes schweinfurthii",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Same grooming pair, closer: one chimp with eyes closed, the other leaning in nose to nose."
+  },
+  "55147673450": {
+    "en": "Chimpanzee",
+    "latin": "Pan troglodytes schweinfurthii",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Adult chimpanzee facing camera on a mossy branch; pale face, white chin hairs, large ears."
+  },
+  "55147525444": {
+    "en": "Chimpanzee",
+    "latin": "Pan troglodytes schweinfurthii",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Chimpanzee reaching out with a long arm into the leaves, profile view."
+  },
+  "55147674270": {
+    "en": "Chimpanzee",
+    "latin": "Pan troglodytes schweinfurthii",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Adult chimp lying flat on its back along a thick branch, hands on belly, with a young chimp (pink ear visible) behind."
+  },
+  "55147526269": {
+    "en": "Chimpanzee",
+    "latin": "Pan troglodytes schweinfurthii",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Chimpanzee curled up in a moss-covered tree fork, framed by lianas."
+  },
+  "55147294371": {
+    "en": "Chimpanzee",
+    "latin": "Pan troglodytes schweinfurthii",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Same tree fork, closer portrait: chimp hugging its knees, toes gripping the bark."
+  },
+  "55147294611": {
+    "en": "Olive Baboon",
+    "latin": "Papio anubis",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Olive-green grizzled fur, dog-like muzzle; adult female with pink sexual swelling carrying a juvenile on her back."
+  },
+  "55147675320": {
+    "en": "Black-necked Tree Agama (probable)",
+    "latin": "Acanthocercus atricollis",
+    "icon": "🦎",
+    "confidence": "low",
+    "_note": "identified by Claude from image: Agamid lizard clinging head-up to a lichen-covered rock: bluish, finely speckled head, greenish-yellow body with orange blotches, yellowish tail. Pattern fits a female/subdued tree agama, but a female rock agama (Agama sp.) can't be ruled out; no dark neck patch clearly visible."
+  },
+  "55147276381": {
+    "en": "Grey-cheeked Mangabey",
+    "latin": "Lophocebus ugandae",
+    "icon": "🐒",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Dark grey-black monkey with shaggy pale brownish-grey shoulder cape, dark face, long tail; fits Uganda (grey-cheeked) mangabey known from Kibale. Taxonomy: often still listed as Lophocebus albigena."
+  },
+  "55147276501": {
+    "en": "Grey-cheeked Mangabey",
+    "latin": "Lophocebus ugandae",
+    "icon": "🐒",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Same individual as previous shot, wider frame; dark body with pale shaggy mantle, tail hanging down."
+  },
+  "55147657035": {
+    "en": "Grey-cheeked Mangabey",
+    "latin": "Lophocebus ugandae",
+    "icon": "🐒",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Dark monkey with shaggy cape and yellowish-brown eyes, partly hidden by foreground leaves; consistent with the other mangabey shots from the same spot minutes earlier."
+  },
+  "55397191550": {
+    "en": "Vervet Monkey",
+    "latin": "Chlorocebus pygerythrus",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Black face with white brow band, grizzled olive-grey fur; two individuals on a lawn, second one blurred in background."
+  },
+  "55395862467": {
+    "en": "Vervet Monkey",
+    "latin": "Chlorocebus pygerythrus",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Black face with pale rim, grizzled grey fur; resting chin on branch half-hidden by leaves."
+  },
+  "55396929528": {
+    "en": "Vervet Monkey",
+    "latin": "Chlorocebus pygerythrus",
+    "icon": "🐒",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Young vervet lying along a branch, black face and big brown eyes looking down through leaves."
+  },
+  "55396980809": {
+    "en": "Vervet Monkey",
+    "latin": "Chlorocebus pygerythrus",
+    "icon": "🐒",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Small, pale juvenile monkey on a mossy branch, face partly turned away and small in frame; size/colour and location (same site as other vervet shots) fit a young vervet, but face markings not clearly visible."
+  },
+  "55395861837": {
+    "en": "Hamerkop",
+    "latin": "Scopus umbretta",
+    "icon": "🐦",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Uniform brown plumage, hammer-shaped head with backward crest, flattened dark bill, wading in the surf on a lakeshore"
+  },
+  "55396802466": {
+    "en": "Little Egret",
+    "latin": "Egretta garzetta",
+    "icon": "🌅",
+    "confidence": "low",
+    "_note": "identified by Claude from image: Pure silhouette against sunset; long broad wings, slim neck and dangling legs suggest an egret/heron, and location matches the Jinja egret colony, but species cannot be confirmed (cattle egret or other herons possible)"
+  },
+  "55397189240": {
+    "en": "Little Egret",
+    "latin": "Egretta garzetta",
+    "icon": "🌕",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Small white egret with slim black bill and dark legs in flight; yellow feet not visible at this size, so other small white egrets cannot be fully excluded"
+  },
+  "55396801411": {
+    "en": "Little Egret",
+    "latin": "Egretta garzetta",
+    "icon": "🌙",
+    "confidence": "low",
+    "_note": "identified by Claude from image: Flock of small white egrets flying to roost at dusk with the moon; birds appear to have dark slender bills (pointing to little egret), but light is low and cattle egrets often fly in mixed roost flights"
+  },
+  "55396925768": {
+    "en": "Pink-backed Pelican",
+    "latin": "Pelecanus rufescens",
+    "icon": "🦤",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Greyish pelican with pale bill and brownish (immature) wing coverts, size/shape fit pink-backed; juvenile great white pelican not fully excluded. Also present: several long-tailed (reed) cormorants (Microcarbo africanus) and a white egret at bottom left"
+  },
+  "55396925623": {
+    "en": "White-breasted Cormorant",
+    "latin": "Phalacrocorax lucidus",
+    "icon": "🐦‍⬛",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Large cormorants with white breast/throat and yellow bare facial skin, standing on a stick nest; African form of great cormorant (sometimes lumped as Phalacrocorax carbo lucidus)"
+  },
+  "55395857902": {
+    "en": "Pink-backed Pelican",
+    "latin": "Pelecanus rufescens",
+    "icon": "🦤",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Grey-white pelicans with shaggy grey crest, pale grey-yellow bill, pinkish feet; immature on right with brown-streaked wings. Long-tailed cormorant (Microcarbo africanus) perched next to the right pelican"
+  },
+  "55396925418": {
+    "en": "Pink-backed Pelican",
+    "latin": "Pelecanus rufescens",
+    "icon": "🦤",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Pale grey pelican in flight, grey head with slight crest, grey bill with yellow tip, pinkish feet, brownish immature coverts; fits pink-backed, but juvenile great white pelican hard to exclude fully in flight"
+  },
+  "55396925188": {
+    "en": "Little Egret",
+    "latin": "Egretta garzetta",
+    "icon": "🐣",
+    "confidence": "low",
+    "_note": "identified by Claude from image: Two downy white heron/egret chicks with dark bills hidden in a nest; little egret likely given the colony, but chicks of other egret species look very similar"
+  },
+  "55396976304": {
+    "en": "Little Egret",
+    "latin": "Egretta garzetta",
+    "icon": "🪽",
+    "confidence": "high",
+    "_note": "identified by Claude from image: All-white egret, slender black bill, dark legs, magenta-pink lores of high breeding condition"
+  },
+  "55396925003": {
+    "en": "Little Egret",
+    "latin": "Egretta garzetta",
+    "icon": "🐣",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Three young white egrets with slender black bills and fluffy crowns; little egret most likely, but juvenile egrets are hard to separate with certainty"
+  },
+  "55397186865": {
+    "en": "Little Egret",
+    "latin": "Egretta garzetta",
+    "icon": "🐣",
+    "confidence": "low",
+    "_note": "identified by Claude from image: Downy grey-white heron/egret chick on the ground (apparently fallen from the colony); species not determinable from chick features, little egret assumed from the colony context"
+  },
+  "55396975579": {
+    "en": "Yellow-billed Kite",
+    "latin": "Milvus aegyptius",
+    "icon": "🦅",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Brown kite with forked tail and clearly yellow bill; yellow bill distinguishes it from black kite, which is also only a winter visitor in June"
+  },
+  "55396799071": {
+    "en": "Little Egret",
+    "latin": "Egretta garzetta",
+    "icon": "🌴",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Small white egret with slender black bill and dark legs perched on a palm frond, mostly backlit; little egret most likely. Dots in the sky are a swarm of small flying insects"
+  },
+  "55396798861": {
+    "en": "Little Egret",
+    "latin": "Egretta garzetta",
+    "icon": "🐣",
+    "confidence": "medium",
+    "_note": "identified by Claude from image: Three white egret chicks with dark slender bills and fluffy crowns standing on a stick nest; little egret most likely given adults in the colony, but not certain from chicks alone"
+  },
+  "55396924288": {
+    "en": "Little Egret",
+    "latin": "Egretta garzetta",
+    "icon": "🪺",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Adult with slender black bill, black legs and long nape plume standing next to a nest with three chicks; another white egret partly visible at right"
+  },
+  "55395856387": {
+    "en": "Yellow-billed Kite",
+    "latin": "Milvus aegyptius",
+    "icon": "🦅",
+    "confidence": "high",
+    "_note": "identified by Claude from image: Dark brown kite, head-on, with bright yellow bill and cere, forked tail; yellow bill separates it from black kite (only a winter visitor in June)"
+  }
+}
