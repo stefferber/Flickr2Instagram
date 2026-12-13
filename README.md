@@ -61,7 +61,7 @@ You need:
   your photos' location is not public, log the script in once (read-only):
   ```bash
   .venv/bin/python flickr_to_instagram.py --flickr-auth                    # prints a URL
-  .venv/bin/python flickr_to_instagram.py --flickr-auth --verifier 123-456-789
+  .venv/bin/python flickr_to_instagram.py --flickr-auth --verifier <CODE>   # code shown by Flickr after authorizing
   ```
 - **Cloudinary** account (free tier is fine), API key with upload rights.
 - **Instagram** Business or Creator account and a Meta app with *Instagram API
