@@ -1057,10 +1057,13 @@ def process_and_post_next_photo():
     log.info(f"Publishing photo {photo_id} ({next_photo.get('title', '')})")
     log.info(f"Caption:\n{entry['caption']}")
 
+    # Flickr signs the URLs of private originals and the signature expires,
+    # so the URL stored at --prepare time goes stale. Fetch a fresh one now.
+    sizes = get_photo_sizes(photo_id)
     src_path = WORK_DIR / f"{photo_id}_original.jpg"
-    download_image(entry["sizes"]["url"], src_path)
+    download_image(sizes["url"], src_path)
 
-    target_w, target_h = determine_target_size(entry["sizes"]["width"], entry["sizes"]["height"])
+    target_w, target_h = determine_target_size(sizes["width"], sizes["height"])
     processed_path = WORK_DIR / f"{photo_id}_processed.jpg"
     resize_and_crop(src_path, processed_path, target_w, target_h)
     log.info(f"Resized to {target_w}x{target_h} -> {processed_path}")
